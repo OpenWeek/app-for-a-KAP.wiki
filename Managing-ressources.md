@@ -18,8 +18,8 @@ Dispose| disposeStage(String name) | -
 Dispose| disposeStage(String[] names) | -
 Dispose| disposeMusic(String internalPath) | -
 Dispose| disposeMusic(String[] internalPaths) | -
-Dispose| disposeAllResources() | 
--
+Dispose| disposeAllResources() | -
+
 ## Data-structure
 
 A note on the data-structure used. Currently, one arrayList of each resource managed is used. So for instance, there are 4 ArrayList used to store the resources. 
